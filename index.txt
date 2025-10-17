@@ -1,0 +1,11 @@
+html
+head
+    title Equinoccio-Espectrostitle
+head
+
+body
+    h1 Espectrosh1
+ 
+
+body
+html

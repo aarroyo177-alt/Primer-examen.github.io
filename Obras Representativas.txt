@@ -1,0 +1,11 @@
+<html>
+<head>
+    <title> Equinoccio-Espectros/title>
+</head>
+
+<body>
+    <h1> Espectros</h1>
+ 
+
+</body>
+</html>
